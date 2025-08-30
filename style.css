@@ -1,0 +1,20 @@
+svg {
+	display: block;
+	margin: 100px auto;
+}
+
+.animated-circle {
+	animation: colorChange 3s infinite alternate;
+}
+
+@keyframes colorChange {
+	0% {
+		fill: #ff6b6b;
+		stroke: #4ecdc4;
+	}
+
+	100% {
+		fill: #4ecdc4;
+		stroke: #ff6b6b;
+	}
+}
